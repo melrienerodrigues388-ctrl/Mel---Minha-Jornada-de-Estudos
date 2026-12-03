@@ -1,14 +1,17 @@
-# Mel — Minha Jornada de Estudos (v1.1)
+# Mel — Minha Jornada de Estudos (v1.2)
 
-**Tecnologia:** HTML, CSS e JavaScript puros, em um único arquivo (`mel.html`). Sem frameworks, sem servidor, sem APIs pagas.
-A única chamada externa é a fonte (Google Fonts), opcional: sem internet, o app usa fontes do sistema.
+**Tecnologia:** HTML, CSS e JavaScript puros em um único arquivo (`index.html`). Sem frameworks, servidor ou APIs pagas.
+A fonte vem do Google Fonts (opcional: sem internet, usa fontes do sistema).
 
-**Armazenamento:** `localStorage` do navegador, chave `mel.v1`. Antes da migração para a v1.1, uma cópia dos dados antigos é guardada na chave `mel.v1.bkp-v1`.
+**Armazenamento:** `localStorage` do navegador, chave `mel.v1`. Ao atualizar de versão, uma cópia dos dados anteriores é guardada em `mel.v1.bkp-v1` ou `mel.v1.bkp-v2`.
+Backups das versões 1.0 e 1.1 (texto copiado em *Backup e configurações*) são migrados automaticamente ao restaurar.
 
-## Como executar fora da plataforma
-1. Dê dois cliques em `mel.html` (abre no navegador), ou hospede o arquivo em qualquer hospedagem estática (GitHub Pages, Netlify, servidor próprio).
-2. Os dados ficam no navegador e no endereço em que o arquivo é aberto. Abrir por `file://` ou por outro endereço começa vazio.
-3. Para levar seus dados: em *Backup e configurações*, use **Copiar backup** no endereço antigo e **Restaurar** no novo.
+## Publicar no GitHub Pages
+1. Crie um repositório no GitHub (por exemplo `mel`).
+2. Envie o arquivo `index.html` para a raiz do repositório.
+3. Em *Settings → Pages*, escolha *Deploy from a branch*, branch `main`, pasta `/ (root)`.
+4. Aguarde alguns minutos: o site fica em `https://SEU-USUARIO.github.io/mel/`.
 
-## Alterando o código
-Abra `mel.html` em um editor de texto. O CSS fica no início, o JavaScript no final do arquivo.
+## Atenção aos dados
+Os dados ficam no navegador e no endereço do site. Ao mudar para o endereço do GitHub Pages, o app começa vazio.
+Antes, em *Backup e configurações* no endereço atual, use **Copiar backup**; no novo endereço, cole o texto e use **Restaurar**.
